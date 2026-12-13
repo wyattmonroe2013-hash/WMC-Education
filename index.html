@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#075b37">
+  <meta name="description" content="The Wyatt Monroe Corporation Educational Services Division website is coming soon.">
+  <title>Educational Services Division | Wyatt Monroe Corporation</title>
+  <link rel="icon" type="image/png" href="assets/wmc-education-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#075b37;--green2:#087747;--ink:#14231d;--muted:#65716b;--line:#dfe7e2;--paper:#fff;--soft:#f3f7f4;--silver:#e8eeea}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topline{height:6px;background:linear-gradient(90deg,#03452b,var(--green2),#9eb9aa,#dce5df)}
+    header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:13px;min-width:0}.brand img{width:58px;height:58px;object-fit:cover;object-position:left center;border-radius:8px}.brand-copy{font-family:Manrope,sans-serif;font-weight:800;font-size:14px;line-height:1.2;letter-spacing:.015em}.brand-copy span{display:block;color:var(--green);font-size:10px;letter-spacing:.13em;text-transform:uppercase;margin-top:5px}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:700;color:#46534c}.navlinks a:hover{color:var(--green)}.nav-cta{padding:11px 17px;border:1px solid #b8cabe;border-radius:5px;color:var(--green)}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#f7faf8 0%,#fff 54%,#eef4f0 100%);border-bottom:1px solid var(--line)}.hero:before{content:"";position:absolute;width:620px;height:620px;border:1px solid rgba(7,91,55,.08);border-radius:50%;right:-180px;top:-330px;box-shadow:0 0 0 45px rgba(7,91,55,.025),0 0 0 95px rgba(7,91,55,.02)}
+    .hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;padding:86px 0 92px;min-height:530px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--green)}
+    h1,h2,h3{font-family:Manrope,Arial,sans-serif}h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-.045em;margin:20px 0 20px;font-weight:800;max-width:650px}h1 em{font-style:normal;color:var(--green)}.lead{font-size:17px;color:#59665f;max-width:560px;margin:0 0 30px}.status{display:inline-flex;align-items:center;gap:10px;border:1px solid #c9d9cf;background:#fff;border-radius:4px;padding:11px 15px;color:#315441;font-size:12px;font-weight:700;letter-spacing:.04em}.dot{width:8px;height:8px;background:#15945a;border-radius:50%;box-shadow:0 0 0 4px #e3f3e9}
+    .hero-logo{background:#fff;border:1px solid #e0e7e2;border-radius:8px;padding:22px;box-shadow:0 24px 70px rgba(22,54,37,.09);transform:rotate(1deg)}.hero-logo img{display:block;width:100%;height:auto;border-radius:3px}
+    .section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section-kicker{color:var(--green);font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.section h2{font-size:clamp(27px,3vw,38px);letter-spacing:-.035em;line-height:1.2;margin:10px 0 12px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:6px;padding:25px;background:#fff;min-height:190px}.card-mark{width:34px;height:34px;border:1px solid #c7d9cd;border-radius:5px;display:grid;place-items:center;color:var(--green);font-family:Manrope,sans-serif;font-weight:800;font-size:13px}.card h3{font-size:17px;margin:18px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0}.muted-band{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.band-inner{display:flex;justify-content:space-between;align-items:center;gap:40px;padding:48px 0}.band-inner h2{font-size:26px;line-height:1.25;margin:0 0 8px}.band-inner p{color:var(--muted);margin:0;max-width:620px;font-size:14px}.band-tag{flex:none;border-left:3px solid var(--green);padding:8px 0 8px 18px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    footer{background:#10271d;color:#eaf1ec;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer-name{font-family:Manrope,sans-serif;font-size:13px;font-weight:800}.footer-sub{color:#aebfb4;font-size:11px;margin-top:4px}.copyright{color:#aebfb4;font-size:11px;text-align:right}
+    @media(max-width:800px){.nav{height:72px}.navlinks{gap:15px}.navlinks a:not(.nav-cta){display:none}.hero-inner{grid-template-columns:1fr;gap:35px;padding:62px 0}.hero-logo{max-width:620px}.cards{grid-template-columns:1fr}.card{min-height:0}.band-inner{align-items:flex-start;flex-direction:column;gap:20px}}
+    @media(max-width:480px){.shell{width:min(100% - 32px,1160px)}.brand img{width:48px;height:48px}.brand-copy{font-size:12px}.brand-copy span{font-size:9px}.nav-cta{font-size:11px;padding:9px 11px}.hero-inner{padding:50px 0}.lead{font-size:15px}.hero-logo{padding:10px}.section{padding:58px 0}.footer-inner{align-items:flex-start;flex-direction:column}.copyright{text-align:left}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="shell nav">
+      <a class="brand" href="#top" aria-label="Wyatt Monroe Corporation Educational Services Division home">
+        <img src="assets/wmc-education-logo.png" alt="WMC Educational Services Division logo">
+        <div class="brand-copy">Wyatt Monroe Corporation<span>Educational Services Division</span></div>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#division">The Division</a><a href="#focus">Our Focus</a><a class="nav-cta" href="#updates">Website Preview</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero-inner">
+        <div>
+          <div class="eyebrow">Wyatt Monroe Corporation</div>
+          <h1>Education.<br><em>Built for what’s next.</em></h1>
+          <p class="lead">Welcome to the Educational Services Division of Wyatt Monroe Corporation. Our online home is currently being prepared.</p>
+          <div class="status"><span class="dot"></span> OFFICIAL WEBSITE — COMING SOON</div>
+        </div>
+        <div class="hero-logo"><img src="assets/wmc-education-logo.png" alt="Wyatt Monroe Corporation Educational Services Division corporate logo"></div>
+      </div>
+    </section>
+    <section class="section" id="division">
+      <div class="shell">
+        <div class="section-head"><div class="section-kicker">About this division</div><h2>A dedicated home for educational services.</h2><p>This website will serve as the central information point for the division, its initiatives, and future educational resources.</p></div>
+        <div class="cards" id="focus">
+          <article class="card"><div class="card-mark">01</div><h3>Educational Resources</h3><p>A future destination for learning materials, reference information, and helpful resources.</p></article>
+          <article class="card"><div class="card-mark">02</div><h3>Programs & Initiatives</h3><p>Information about educational projects and initiatives will be published here.</p></article>
+          <article class="card"><div class="card-mark">03</div><h3>Division Updates</h3><p>Announcements and important updates will have a dedicated place on this site.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="muted-band" id="updates">
+      <div class="shell band-inner"><div><h2>Our website is under development.</h2><p>We are preparing this site for the Wyatt Monroe Corporation Educational Services Division. Please check back for future announcements and updates.</p></div><div class="band-tag">A Wyatt Monroe Corporation Division</div></div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner"><div><div class="footer-name">WYATT MONROE CORPORATION</div><div class="footer-sub">Educational Services Division</div></div><div class="copyright">© <span id="year"></span> Wyatt Monroe Corporation. All rights reserved.</div></div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
